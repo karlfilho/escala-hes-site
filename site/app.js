@@ -10,7 +10,7 @@ const MESES = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julh
 const VCLASS = { CLT: "clt", Credenciamento: "cred", Empresa: "emp" };
 const RESERVADO = "RESERVADO";
 const RESIDENTES = "RESIDENTES";
-const TIPOS = { PN: "Pré-natal", CG: "Cir. Gineco", AMB: "Ambulatório" };
+const TIPOS = { PN: "Pré-natal", CG: "Cir. Gineco", AMB: "Ambulatório", GG: "Ginecologia geral" };
 const SETORES = {
   co: { titulo: "Centro Obstétrico", aba: "Escala CO", siglas: [["M", "Manhã"], ["T", "Tarde"], ["N", "Noite"]],
         unid: ["plantão", "plantões"],

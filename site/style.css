@@ -103,6 +103,7 @@ input:focus { border-color: var(--azul); box-shadow: 0 0 0 3px rgba(94, 129, 172
   border-radius: 3px; margin-right: 5px; vertical-align: 1px; background: var(--nord5); color: var(--nord3); font-style: normal; }
 .tp.pn { background: #F3E3BC; color: #8A6A1F; }
 .tp.cg { background: #CFE6EC; color: #2F6876; }
+.tp.gg { background: #DCE9D2; color: #4E6B3A; }
 
 /* ── calendário ── */
 .cab-semana, .grade { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 7px; }

@@ -42,7 +42,8 @@ VINCULOS = {"CLT", "Credenciamento", "Empresa"}
 RESERVADO = "RESERVADO"
 RESIDENTES = "RESIDENTES"
 # setor do ambulatório no Notion → sigla no site; "Residentes" não tem plantonista vinculado
-AMB_TIPOS = {"Pré-natal": "PN", "Cir. Gineco": "CG", "Cir. Gineco - Residentes": "CG", "Ambulatório": "AMB"}
+AMB_TIPOS = {"Pré-natal": "PN", "Cir. Gineco": "CG", "Cir. Gineco - Residentes": "CG", "Ambulatório": "AMB",
+             "Ginecologia geral": "GG"}
 AMB_PERIODOS = "MT"
 # horários cirúrgicos: mesmo formato do ambulatório ([tipo, nome]), aba própria no site
 CC_SETORES = {"Centro Cirúrgico": "CC"}
